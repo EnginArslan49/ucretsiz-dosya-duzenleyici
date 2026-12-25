@@ -1,124 +1,58 @@
-# 📁 Dosya Düzenleyici
+<div align="center">
 
-> Dosyalarınızı uzantılarına göre otomatik olarak düzenleyen, kullanıcı dostu bir masaüstü uygulaması.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Dosya%20D%C3%BCzenleyici&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%C3%9Ccretsiz%20Masa%C3%BCst%C3%BC%20Uygulamas%C4%B1&descAlignY=58" width="100%" alt="Dosya Düzenleyici"/>
 
-![Python](https://img.shields.io/badge/Python-3.7%2B-blue?style=flat-square&logo=python)
-![Tkinter](https://img.shields.io/badge/GUI-Tkinter-green?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey?style=flat-square&logo=windows)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
-![Version](https://img.shields.io/badge/Version-1.0.0-orange?style=flat-square)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=650&lines=%F0%9F%93%81+Da%C4%9F%C4%B1n%C4%B1k+klas%C3%B6rleri+saniyeler+i%C3%A7inde+d%C3%BCzenleyin;%F0%9F%97%82%EF%B8%8F+Uzant%C4%B1ya+g%C3%B6re+otomatik+klas%C3%B6rleme;%F0%9F%9B%A1%EF%B8%8F+Dosyalar+silinmez%2C+kopyalan%C4%B1r;%F0%9F%93%A6+S%C4%B1f%C4%B1r+harici+ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k" alt="Özellik tanıtımı"/>
 
-**Geliştirici:** Engin ARSLAN  
-**Sürüm:** 1.0.0  
-**Lisans:** MIT
+<br/>
 
----
+![Python](https://img.shields.io/badge/Python-3.7%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-2EA44F?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-F1C40F?style=for-the-badge)
+![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-1.1.0-orange?style=for-the-badge)
 
-## 🌐 Bağlantılar
+[![v1.1.0 İndir](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_%C4%B0ndir-v1.1.0-2EA44F?style=for-the-badge)](https://github.com/EnginArslan49/ucretsiz-dosya-duzenleyici/releases/tag/v1.1.0)
 
-[![GitHub](https://img.shields.io/badge/GitHub-EnginArslan49-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EnginArslan49?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Engin_Arslan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/engin-arslan-49e04/)
-[![Instagram](https://img.shields.io/badge/Instagram-49engn04-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/49engn04)
-[![YouTube](https://img.shields.io/badge/YouTube-@ramkafe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ramkafe)
+**[Özellikler](#-özellikler)** •
+**[Arayüz](#-arayüz)** •
+**[Kurulum](#-kurulum)** •
+**[Kullanım](#-kullanım)** •
+**[Derleme](#-exe-olarak-derleme)** •
+**[SSS](#-sık-sorulan-sorular)** •
+**[İletişim](#-iletişim)**
 
----
-
-## 📋 İçindekiler
-
-- [Uygulama Hakkında](#-uygulama-hakkında)
-- [Özellikler](#-özellikler)
-- [Ekran Görüntüsü](#-ekran-görüntüsü)
-- [Kurulum](#-kurulum)
-- [Kullanım](#-kullanım)
-- [Klasör Yapısı](#-klasör-yapısı)
-- [EXE Olarak Derleme](#-exe-olarak-derleme)
-- [Teknik Detaylar](#-teknik-detaylar)
-- [Güvenlik ve Veri Bütünlüğü](#-güvenlik-ve-veri-bütünlüğü)
-- [SSS](#-sss-sıkça-sorulan-sorular)
-- [Sorun Giderme](#-sorun-giderme)
-- [Katkıda Bulunma](#-katkıda-bulunma)
-- [Lisans](#-lisans)
-- [İletişim](#-iletişim)
+</div>
 
 ---
 
 ## 🎯 Uygulama Hakkında
 
-**Dosya Düzenleyici**, karışık dosyalarla dolu bir klasörü saniyeler içinde düzenli bir arşive dönüştüren bir masaüstü uygulamasıdır. Seçtiğiniz klasördeki tüm dosyaları **uzantılarına göre** otomatik olarak gruplandırır ve `Düzenleme` adında bir alt klasör altında toplar.
+**Dosya Düzenleyici**, karışık bir klasörü düzenli bir arşive dönüştürür. Seçtiğiniz klasördeki dosyaları **uzantılarına göre** gruplandırır ve `Düzenleme` adlı bir alt klasörde toplar.
 
-### Neden Bu Uygulama?
-
-- 🗂️ **İndirilenler klasörünüz dağınık mı?** Tek tıkla düzenleyin.
-- 📸 **Fotoğraf, video ve belgeler birbirine mi karıştı?** Uzantılarına göre ayırın.
-- 🚀 **Dosya yönetimiyle vakit kaybetmek istemiyor musunuz?** Otomatikleştirin.
-- 💾 **Hiçbir veri kaybı olmadan** güvenli bir şekilde organize edin.
+> 💡 İndirilenler klasörünüz dağınıksa veya fotoğraf, video ve belgeleriniz birbirine karıştıysa tek tıkla düzenleyin.
 
 ---
 
 ## ✨ Özellikler
 
-### Temel Özellikler
-- ✅ **Otomatik Klasörleme:** Dosyalar uzantılarına göre (`jpg`, `pdf`, `mp4` vb.) alt klasörlere taşınır.
-- ✅ **Düzenleme Klasörü:** Tüm düzenlemeler `Düzenleme/` adında bir ana klasör altında yapılır.
-- ✅ **Uzantısız Dosyalar:** Uzantısı olmayan dosyalar `uzantisiz/` klasörüne taşınır.
-- ✅ **Çakışma Önleme:** Aynı isimli dosyalar otomatik olarak numaralandırılır (`_1`, `_2`...).
-- ✅ **Büyük/Küçük Harf Duyarsız:** `.JPG`, `.jpg`, `.Jpg` hepsi aynı `jpg/` klasörüne gider.
-
-### Kullanıcı Deneyimi
-- 🎨 **Modern Arayüz:** Tkinter ile tasarlanmış şık ve sade bir GUI.
-- 🖥️ **Ekran Ortası:** Uygulama dikey ve yatay olarak ekranın tam ortasında açılır.
-- 📊 **Canlı İşlem Günlüğü:** Her dosyanın taşınma durumu anlık olarak gösterilir.
-- 📖 **Entegre Kullanım Kılavuzu:** Uygulama içinden erişilebilen detaylı rehber.
-- 🎉 **Profesyonel Başarı Bildirimi:** İşlem sonunda bilgilendirici bir teşekkür penceresi.
-- ⚡ **Donmayan Arayüz:** İşlem arka planda çalışır (threading), arayüz donmaz.
-
-### Sosyal Medya Entegrasyonu
-- 🌐 **Renkli Sosyal Medya Butonları:** GitHub, LinkedIn, Instagram ve YouTube ikonları ile tek tıkla erişim.
-- 🔗 **Başarı Penceresinde de Linkler:** İşlem sonrası açılan pencerede de sosyal medya butonları yer alır.
-
-### Güvenlik
-- 🔒 **Kontrollü Çıkış:** X, Alt+F4 veya ESC ile çıkış **engellenir** — sadece onaylı çıkış.
-- 🛡️ **Kendi EXE'sini Korur:** Uygulama kendi çalıştırılabilir dosyasını taşımaz.
-- ⚠️ **İşlem Sırasında Kilit:** İşlem devam ederken çıkış yapılamaz.
-- 💾 **Veri Kaybı Yok:** Dosyalar **silinmez**, sadece taşınır.
-
-### Teknik
-- 🚀 **Tek EXE:** PyInstaller ile tek dosyaya dönüştürülebilir.
-- 🖥️ **Platform Bağımsız:** Windows'ta test edilmiştir (Linux/macOS'ta da çalışır).
-- 📦 **Sıfır Bağımlılık:** Sadece Python standart kütüphaneleri kullanır.
+| 🗂️ Düzenleme | 🎨 Kullanım Deneyimi | 🔒 Güvenlik |
+|---|---|---|
+| Uzantıya göre otomatik klasörleme | Sade ve modern Tkinter arayüzü | Dosyalar silinmez, kopyalanır |
+| Uzantısız dosyalar için `uzantisiz/` | Canlı işlem günlüğü | Aynı isimli dosyalar numaralandırılır |
+| `.JPG` ve `.jpg` aynı klasöre gider | Entegre kullanım kılavuzu | Uygulama kendi EXE'sini kopyalamaz |
+| Tüm çıktı `Düzenleme/` altında | Ekran ortasında açılır | Onaylı çıkış mekanizması |
+| Yalnızca birinci seviye dosyalar işlenir | Arka planda çalışır, arayüz donmaz | İşlem sırasında çıkış engellenir |
 
 ---
 
-## 🖼️ Ekran Görüntüsü
+## 🖼 Arayüz
 
-```
-┌──────────────────────────────────────────────────────────┐
-│              📁 DOSYA DÜZENLEYİCİ                        │
-│      Dosyalarınızı uzantılarına göre otomatik düzenleyin │
-│                                                          │
-│   [❓ NASIL KULLANILIR?]                 [❌ ÇIKIŞ]      │
-│                                                          │
-│   ┌────────────────────────────────────────────────┐     │
-│   │ Düzenlenecek Klasör:                           │     │
-│   │ [C:\Users\Kullanıcı\Downloads.....] [Gözat...] │     │
-│   └────────────────────────────────────────────────┘     │
-│                                                          │
-│            [🗂️  DÜZENLEMEYİ BAŞLAT]                      │
-│                                                          │
-│   İşlem Günlüğü:                                         │
-│   ┌────────────────────────────────────────────────┐     │
-│   │   ✔ foto1.jpg → Düzenleme/jpg/                 │     │
-│   │   ✔ belge.pdf → Düzenleme/pdf/                 │     │
-│   │ ============================================   │     │
-│   │ 📊 Taşınan dosya : 3   |   Hata : 0            │     │
-│   └────────────────────────────────────────────────┘     │
-│                                                          │
-│   🌐 Beni Sosyal Medyada Takip Edin                      │
-│   [🐙 GitHub] [💼 LinkedIn] [📸 Instagram] [▶ YouTube]   │
-│                                                          │
-│          © Engin ARSLAN • Tüm hakları saklıdır.          │
-└──────────────────────────────────────────────────────────┘
-```
+<div align="center">
+
+<img src="https://github.com/EnginArslan49/ucretsiz-dosya-duzenleyici/blob/master/v1.1.0/arayuzler/001-Aray%C3%BCz.png?raw=true" alt="Dosya Düzenleyici arayüzü" width="700"/>
+
+</div>
 
 ---
 
@@ -127,408 +61,189 @@
 ### Gereksinimler
 
 | Gereksinim | Minimum | Önerilen |
-|------------|---------|----------|
-| **Python** | 3.7 | 3.10+ |
-| **İşletim Sistemi** | Windows 7 | Windows 10/11 |
-| **RAM** | 64 MB | 128 MB+ |
-| **Disk Alanı** | 5 MB (kaynak) / 15 MB (EXE) | — |
+|---|---|---|
+| Python | 3.7 | 3.10+ |
+| İşletim sistemi | Windows 7 (Python 3.8'e kadar) | Windows 10/11 |
+| RAM | 64 MB | 128 MB+ |
+| Disk alanı | 5 MB (kaynak) / 15 MB (EXE) | — |
 
-### Yöntem 1: Doğrudan Python ile Çalıştırma
+### Yöntem 1: Python ile çalıştırma
 
 ```bash
-# 1. Python'un kurulu olduğundan emin olun
-python --version
-
-# 2. Depoyu klonlayın
-git clone https://github.com/EnginArslan49/dosya-duzenleyici.git
-cd dosya-duzenleyici
-
-# 3. Uygulamayı çalıştırın
+git clone https://github.com/EnginArslan49/ucretsiz-dosya-duzenleyici.git
+cd ucretsiz-dosya-duzenleyici
 python dosya_duzenleyici.py
 ```
 
-### Yöntem 2: EXE Olarak Kullanma
+### Yöntem 2: Hazır EXE
 
-`Releases` sekmesinden `DosyaDuzenleyici_EnginARSLAN.exe` dosyasını indirin ve çift tıklayarak çalıştırın. **Python kurulumu gerekmez.**
+En güncel sürüm olan [**v1.1.0** sayfasından](https://github.com/EnginArslan49/ucretsiz-dosya-duzenleyici/releases/tag/v1.1.0) `DosyaDuzenleyici_EnginARSLAN.exe` dosyasını indirip çift tıklayın. **Python kurulumu gerekmez.**
 
-> ⚠️ **Windows SmartScreen Uyarısı:** İmzasız EXE dosyaları ilk çalıştırmada uyarı verebilir. "Daha fazla bilgi" → "Yine de çalıştır" seçeneğini kullanın.
+> [!WARNING]
+> İmzasız EXE dosyaları ilk çalıştırmada Windows SmartScreen uyarısı verebilir. Dosyayı bu depodan indirdiğinizden eminseniz **Daha fazla bilgi → Yine de çalıştır** seçeneğini kullanın.
 
 ---
 
 ## 📖 Kullanım
 
-### Hızlı Başlangıç (3 Adım)
-
-```
-1. GÖZAT  →  Düzenlemek istediğiniz klasörü seçin
-2. BAŞLAT →  "DÜZENLEMEYİ BAŞLAT" butonuna tıklayın
-3. TAMAM  →  Başarı penceresini onaylayın
+```mermaid
+flowchart LR
+    A([📂 Gözat]) --> B([🗂️ Düzenlemeyi Başlat]) --> C([📊 Günlüğü İzle]) --> D([🎉 Tamam])
 ```
 
-### Detaylı Kullanım
+1. **Gözat...** ile düzenlenecek klasörü seçin.
+2. **DÜZENLEMEYİ BAŞLAT** butonuna tıklayın.
+3. **İşlem Günlüğü**'nden dosyaların durumunu canlı izleyin.
+4. Başarı penceresindeki özeti inceleyip **TAMAM**'a basın.
 
-#### Adım 1: Klasör Seçimi
-- **"Gözat..."** butonuna tıklayın.
-- Açılan dosya gezgininden düzenlemek istediğiniz klasörü seçin.
-- Seçilen yol ekranda görüntülenecektir.
+Ayrıntılı rehber için uygulama içindeki **❓ NASIL KULLANILIR?** butonunu kullanabilirsiniz.
 
-#### Adım 2: İşlemi Başlatma
-- **"🗂️ DÜZENLEMEYİ BAŞLAT"** butonuna tıklayın.
-- İşlem arka planda başlar; arayüz kullanılabilir kalır.
-- **"İşlem Günlüğü"** alanından her dosyanın durumunu canlı izleyebilirsiniz.
+### Öncesi ve sonrası
 
-#### Adım 3: Sonuç Kontrolü
-- İşlem bittiğinde **başarı penceresi** açılır.
-- Taşınan dosya sayısı ve hedef klasör bilgisi gösterilir.
-- **"TAMAM"** butonuna basarak pencereyi kapatın.
-
-### Kullanım Kılavuzu
-
-Uygulama içindeki **"❓ NASIL KULLANILIR?"** butonuna tıklayarak şu bilgilere erişebilirsiniz:
-- Uygulamanın amacı ve örnekler
-- Adım adım kullanım talimatları
-- Klasör yapısı karşılaştırması (öncesi/sonrası)
-- Önemli notlar ve ipuçları
-- Çıkış davranışları
-- Sosyal medya bağlantıları
-- SSS
-
----
-
-## 🗂️ Klasör Yapısı
-
-### İşlem Öncesi (Karışık)
+<table>
+<tr><th>Öncesi</th><th>Sonrası</th></tr>
+<tr>
+<td valign="top">
 
 ```
 Belgelerim/
 ├── foto1.jpg
 ├── foto2.JPG
 ├── belge.pdf
-├── rapor.docx
 ├── video.mp4
-├── muzik.mp3
 └── README
 ```
 
-### İşlem Sonrası (Düzenli)
+</td>
+<td valign="top">
 
 ```
 Belgelerim/
-├── Düzenleme/                    ← Yeni oluşturulan klasör
-│   ├── jpg/
-│   │   ├── foto1.jpg
-│   │   └── foto2.JPG
-│   ├── pdf/
-│   │   └── belge.pdf
-│   ├── docx/
-│   │   └── rapor.docx
-│   ├── mp4/
-│   │   └── video.mp4
-│   ├── mp3/
-│   │   └── muzik.mp3
-│   └── uzantisiz/
-│       └── README
-└── (Diğer alt klasörler etkilenmez)
+├── (orijinal dosyalar yerinde kalır)
+└── Düzenleme/
+    ├── jpg/
+    │   ├── foto1.jpg
+    │   └── foto2.JPG
+    ├── pdf/belge.pdf
+    ├── mp4/video.mp4
+    └── uzantisiz/README
 ```
 
-### Çakışma Örneği
+</td>
+</tr>
+</table>
 
-Eğer `Düzenleme/jpg/` klasöründe zaten `foto1.jpg` varsa:
-
-```
-Belgelerim/Düzenleme/jpg/
-├── foto1.jpg      ← Önceden var olan
-└── foto1_1.jpg    ← Yeni taşınan (otomatik numaralandırıldı)
-```
+Hedefte aynı isimde dosya varsa üzerine yazılmaz: `foto1.jpg` → `foto1_1.jpg`
 
 ---
 
-## 🛠️ EXE Olarak Derleme
-
-### 1. PyInstaller Kurulumu
+## 🛠 EXE Olarak Derleme
 
 ```bash
 pip install pyinstaller
+pyinstaller --onefile --windowed --clean --name "DosyaDuzenleyici_EnginARSLAN" dosya_duzenleyici.py
 ```
 
-### 2. Tek EXE Oluşturma
+Çıktı `dist/` klasöründe oluşur. Özel simge için `--icon=ikon.ico` ekleyin.
 
-```bash
-pyinstaller --onefile --windowed --name "DosyaDuzenleyici_EnginARSLAN" dosya_duzenleyici.py
-```
-
-### 3. Parametreler
+<details>
+<summary><b>Derleme parametreleri</b></summary>
 
 | Parametre | Açıklama |
-|-----------|----------|
-| `--onefile` | Tek bir `.exe` dosyası oluşturur |
-| `--windowed` | Konsol penceresi açmaz (GUI uygulaması için) |
+|---|---|
+| `--onefile` | Tek `.exe` dosyası üretir |
+| `--windowed` | Konsol penceresi açmaz |
+| `--clean` | Önceki derleme kalıntılarını temizler |
 | `--name` | Çıktı dosyasının adı |
-| `--icon=ikon.ico` | *(Opsiyonel)* Özel simge ekler |
-| `--uac-admin` | *(Opsiyonel)* Yönetici izni ister |
-| `--clean` | *(Opsiyonel)* Önceki derleme kalıntılarını temizler |
+| `--icon` | Özel simge ekler |
 
-### 4. Gelişmiş Derleme Komutu
-
-```bash
-pyinstaller --onefile --windowed --clean --name "DosyaDuzenleyici_EnginARSLAN" --icon "ikon.ico" dosya_duzenleyici.py
-```
-
-### 5. Sonuç
-
-Derleme sonrası dosyalar:
-
-```
-proje/
-├── build/                               ← Geçici derleme dosyaları (silinebilir)
-├── dist/
-│   └── DosyaDuzenleyici_EnginARSLAN.exe ← ✅ KULLANIMA HAZIR
-├── dosya_duzenleyici.py
-└── DosyaDuzenleyici_EnginARSLAN.spec
-```
-
-> 💡 **İpucu:** EXE boyutunu küçültmek için `--exclude-module` parametresi kullanabilirsiniz. Tkinter uygulamaları için tipik EXE boyutu **10-15 MB** arasındadır.
+</details>
 
 ---
 
 ## 🔧 Teknik Detaylar
 
-### Kullanılan Teknolojiler
-
 | Teknoloji | Amaç |
-|-----------|------|
-| **Python 3.7+** | Ana programlama dili |
-| **Tkinter** | Grafik kullanıcı arayüzü (GUI) |
-| **threading** | Arka plan işlemleri (donmayan arayüz) |
-| **shutil** | Dosya taşıma işlemleri |
-| **os** | Dosya sistemi işlemleri |
-| **webbrowser** | Sosyal medya bağlantılarını açma |
-| **PyInstaller** | EXE paketleme |
+|---|---|
+| Tkinter | Grafik arayüz |
+| threading | Arka plan işlemleri |
+| shutil / os | Dosya kopyalama ve dosya sistemi |
+| webbrowser | Sosyal medya bağlantıları |
+| PyInstaller | EXE paketleme (yalnızca derleme için) |
 
-### Mimari Genel Bakış
+<details>
+<summary><b>Sınıf yapısı: <code>DosyaDuzenleyici</code></b></summary>
 
-```
-┌────────────────────────────────────────────┐
-│           DosyaDuzenleyici (Sınıf)         │
-├────────────────────────────────────────────┤
-│  • arayuz_olustur()      → GUI elemanları  │
-│  • sosyal_medya_olustur()→ Sosyal butonlar │
-│  • sosyal_medya_ac()     → Link açıcı      │
-│  • klasor_sec()          → Klasör seçimi   │
-│  • duzenlemeyi_baslat()  → İşlem başlatıcı │
-│  • duzenle()             → Ana mantık      │
-│  • islemi_bitir()        → İşlem sonlandırıcı │
-│  • basari_mesaji_goster()→ Başarı penceresi│
-│  • kullanim_kilavuzu_goster() → Rehber     │
-│  • guvenli_cikis()       → Kontrollü çıkış │
-└────────────────────────────────────────────┘
-```
+| Metot | Görev |
+|---|---|
+| `arayuz_olustur()` | Arayüz elemanları |
+| `sosyal_medya_olustur()` | Sosyal medya butonları |
+| `sosyal_medya_ac()` | Bağlantı açma |
+| `klasor_sec()` | Klasör seçimi |
+| `duzenlemeyi_baslat()` | İşlemi başlatma |
+| `duzenle()` | Ana düzenleme mantığı |
+| `islemi_bitir()` | İşlemi sonlandırma |
+| `basari_mesaji_goster()` | Başarı penceresi |
+| `kullanim_kilavuzu_goster()` | Kullanım kılavuzu |
+| `guvenli_cikis()` | Onaylı çıkış |
 
-### Ekran Ortalama Formülü
-
-```python
-genislik = 680
-yukseklik = 720
-ekran_genislik = root.winfo_screenwidth()
-ekran_yukseklik = root.winfo_screenheight()
-x = (ekran_genislik - genislik) // 2
-y = (ekran_yukseklik - yukseklik) // 2
-root.geometry(f"{genislik}x{yukseklik}+{x}+{y}")
-```
+</details>
 
 ---
 
-## 🔒 Güvenlik ve Veri Bütünlüğü
+## ❓ Sık Sorulan Sorular
 
-### Veri Kaybı Riski: **YOK**
+<details>
+<summary><b>Dosyalarım silinir mi?</b></summary>
 
-- ❌ Dosyalar **silinmez**
-- ❌ Dosyalar **üzerine yazılmaz**
-- ❌ İçerik **değiştirilmez**
-- ✅ Dosyalar sadece **taşınır** (`shutil.move`)
+Hayır. Dosyalar silinmez, kopyalanır; orijinalleri yerinde kalır.
+</details>
 
-### Kontrollü Çıkış Mekanizması
+<details>
+<summary><b>Alt klasörlerdeki dosyalar da düzenlenir mi?</b></summary>
 
-| Tetikleyici | Davranış |
-|-------------|----------|
-| **X (Çarpı)** | Onay sorar → Onaylanırsa çıkar |
-| **Alt+F4** | Onay sorar → Onaylanırsa çıkar |
-| **ESC** | Onay sorar → Onaylanırsa çıkar |
-| **ÇIKIŞ butonu** | Onay sorar → Onaylanırsa çıkar |
-| **İşlem sırasında** | ⚠️ Çıkış **engellenir** |
+Hayır. Yalnızca seçilen klasörün birinci seviyesindeki dosyalar işlenir.
+</details>
 
----
+<details>
+<summary><b>İşlemi geri alabilir miyim?</b></summary>
 
-## ❓ SSS (Sıkça Sorulan Sorular)
+Orijinal dosyalar yerinde kaldığı için `Düzenleme/` klasörünü silmeniz yeterlidir.
+</details>
 
-### S1: Dosyalarım silinir mi?
-**C:** Hayır. Dosyalar **yalnızca taşınır**, hiçbir şekilde silinmez veya içerikleri değiştirilmez.
+<details>
+<summary><b>Çok sayıda dosyada çalışır mı?</b></summary>
 
-### S2: Alt klasörlerdeki dosyalar da düzenlenir mi?
-**C:** Hayır. Yalnızca seçtiğiniz klasörün **birinci seviyesindeki** dosyalar işlenir. Alt klasörlerin içeriğine dokunulmaz.
+Evet, 10.000+ dosyada işlem biraz zaman alabilir. İlerlemeyi işlem günlüğünden izleyebilirsiniz.
+</details>
 
-### S3: İşlemi geri alabilir miyim?
-**C:** Otomatik geri alma yoktur. Ancak taşınan dosyaları `Düzenleme/` klasöründen alıp elle eski yerlerine taşıyabilirsiniz.
+<details>
+<summary><b>EXE'yi nereye koymalıyım?</b></summary>
 
-### S4: 10.000+ dosyalı bir klasörde çalışır mı?
-**C:** Evet, ancak işlem biraz zaman alabilir. İşlem Günlüğü'nden ilerlemeyi izleyebilirsiniz.
-
-### S5: EXE'yi nereye koymalıyım?
-**C:** **İstediğiniz yere** koyabilirsiniz (Masaüstü önerilir). EXE, düzenlenecek klasörün içinde olmak zorunda değildir. Uygulama içinden "Gözat" ile klasörü seçersiniz.
-
-### S6: Uygulama kendi EXE'sini taşır mı?
-**C:** Hayır. Kod, `sys.executable` kontrolü ile kendi EXE dosyasını **otomatik atlar**.
-
-### S7: `.JPG` ve `.jpg` ayrı klasörlere mi gider?
-**C:** Hayır. Uzantılar küçük harfe çevrildiği için ikisi de `jpg/` klasörüne gider.
-
-### S8: Aynı isimde iki dosya varsa ne olur?
-**C:** Otomatik olarak numaralandırılır: `dosya.jpg`, `dosya_1.jpg`, `dosya_2.jpg`...
-
-### S9: Uzantısız dosyalar nereye gider?
-**C:** `Düzenleme/uzantisiz/` klasörüne taşınır.
-
-### S10: Windows Defender uyarı veriyor, ne yapmalıyım?
-**C:** PyInstaller ile üretilen imzasız EXE'ler ilk çalıştırmada uyarı verebilir. "Daha fazla bilgi" → "Yine de çalıştır" seçin. Kalıcı çözüm için kod imzalama sertifikası gerekir.
-
-### S11: Sosyal medya butonları çalışmıyor, ne yapmalıyım?
-**C:** Butonlar varsayılan tarayıcınızı kullanarak ilgili sayfayı açar. Tarayıcınızın varsayılan olarak ayarlı olduğundan emin olun. Sorun devam ederse bağlantıları elle tarayıcıya yapıştırabilirsiniz.
-
----
-
-## 🐛 Sorun Giderme
-
-### Sorun: Uygulama açılmıyor
-**Çözüm:**
-- Python 3.7+ kurulu mu kontrol edin: `python --version`
-- Tkinter kurulu mu kontrol edin: `python -c "import tkinter"`
-- Linux'ta: `sudo apt-get install python3-tk`
-- macOS'ta: `brew install python-tk`
-
-### Sorun: "Permission denied" hatası
-**Çözüm:**
-- Klasörün yazma izni olduğundan emin olun
-- EXE'yi yönetici olarak çalıştırın (sağ tık → Yönetici olarak çalıştır)
-- Klasör başka bir program tarafından kullanılıyor olabilir
-
-### Sorun: EXE çok yavaş açılıyor
-**Çözüm:**
-- İlk açılışta Windows Defender tarama yapar; sonraki açılışlar hızlıdır
-- `--onedir` parametresi ile klasör olarak derleyin (daha hızlı açılır)
-
-### Sorun: EXE çalışmıyor / hemen kapanıyor
-**Çözüm:**
-- `--windowed` yerine `--console` ile derleyin, hata mesajlarını görün
-- Antivirüs yazılımını geçici olarak devre dışı bırakın
-- EXE'yi yönetici olarak çalıştırın
-
-### Sorun: Uygulama ekranın ortasında açılmıyor
-**Çözüm:**
-- Çoklu monitör kullanıyorsanız, birincil monitörde açılır
-- Ekran çözünürlüğünüz çok düşükse (ör. 800x600), pencere taşabilir
-
-### Sorun: İşlem Günlüğü boş kalıyor
-**Çözüm:**
-- Klasörde taşınacak dosya olmayabilir (boş klasör veya tümü zaten düzenlenmiş)
-- "Gözat" ile doğru klasörü seçtiğinizden emin olun
+İstediğiniz yere. Düzenlenecek klasörü uygulama içinden seçersiniz.
+</details>
 
 ---
 
 ## 🤝 Katkıda Bulunma
 
-Katkılarınız memnuniyetle karşılanır! Lütfen şu adımları izleyin:
+1. Depoyu fork'layın.
+2. Dal oluşturun: `git checkout -b ozellik/yeni-ozellik`
+3. PEP 8'e uygun kod yazın ve test edin.
+4. Commit edin: `git commit -m "feat: yeni özellik eklendi"`
+5. Push edip **Pull Request** açın.
 
-### 1. Fork'layın
-GitHub üzerinden projeyi fork'layın: [EnginArslan49/dosya-duzenleyici](https://github.com/EnginArslan49?tab=repositories)
-
-### 2. Özellik Dalı Oluşturun
-```bash
-git checkout -b ozellik/yeni-ozellik-adi
-```
-
-### 3. Değişikliklerinizi Yapın
-Kod standartlarına uyun:
-- **PEP 8** uyumlu Python kodu
-- Anlamlı değişken/fonksiyon isimleri
-- Türkçe yorumlar ve docstring'ler
-
-### 4. Test Edin
-```bash
-python dosya_duzenleyici.py
-```
-
-### 5. Commit ve Push
-```bash
-git add .
-git commit -m "feat: yeni özellik eklendi"
-git push origin ozellik/yeni-ozellik-adi
-```
-
-### 6. Pull Request Açın
-Değişikliklerinizi açıklayan detaylı bir PR oluşturun.
-
-### Katkı Kuralları
-- ✅ Türkçe commit mesajları tercih edilir
-- ✅ Kodunuzu yorumlayın
-- ✅ Test edin
-- ❌ Var olan özellikleri bozmayın
-
----
-
-## 📝 Sürüm Geçmişi
-
-### v1.0.1 (Sosyal Medya Güncellemesi)
-- ✅ Sosyal medya butonları eklendi (GitHub, LinkedIn, Instagram, YouTube)
-- ✅ Uygulama ekranın ortasında açılıyor
-- ✅ Başarı penceresinde de sosyal medya butonları
-- ✅ Kullanım kılavuzuna sosyal medya bölümü eklendi
-
-### v1.0.0 (İlk Sürüm)
-- ✅ Temel dosya düzenleme işlevi
-- ✅ Uzantıya göre otomatik klasörleme
-- ✅ "Düzenleme" ana klasörü
-- ✅ Çakışma önleme (numaralandırma)
-- ✅ Kontrollü çıkış mekanizması
-- ✅ Entegre kullanım kılavuzu
-- ✅ Profesyonel başarı penceresi
-- ✅ Donmayan arayüz (threading)
-- ✅ EXE olarak derleme desteği
+Hata ve öneriler için [Issues](https://github.com/EnginArslan49/ucretsiz-dosya-duzenleyici/issues) sayfasını kullanın.
 
 ---
 
 ## 📄 Lisans
 
-Bu proje **MIT Lisansı** altında lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakın.
-
-```
-MIT License
-
-Copyright (c) 2024 Engin ARSLAN
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+Bu proje **MIT Lisansı** ile lisanslanmıştır. © 2026 Engin ARSLAN
 
 ---
 
-## 📞 İletişim & Sosyal Medya
-
-**Geliştirici:** Engin ARSLAN
+## 📞 İletişim
 
 <div align="center">
 
@@ -537,41 +252,12 @@ SOFTWARE.
 [![Instagram](https://img.shields.io/badge/Instagram-49engn04-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/49engn04)
 [![YouTube](https://img.shields.io/badge/YouTube-@ramkafe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ramkafe)
 
-</div>
+<br/>
 
-| Platform | Bağlantı |
-|----------|----------|
-| 🐙 **GitHub** | [github.com/EnginArslan49](https://github.com/EnginArslan49?tab=repositories) |
-| 💼 **LinkedIn** | [linkedin.com/in/engin-arslan-49e04](https://www.linkedin.com/in/engin-arslan-49e04/) |
-| 📸 **Instagram** | [instagram.com/49engn04](https://www.instagram.com/49engn04) |
-| ▶ **YouTube** | [youtube.com/@ramkafe](https://www.youtube.com/@ramkafe) |
-
-### Hata Bildirimi
-Hata bulduysanız lütfen [Issues](https://github.com/EnginArslan49?tab=repositories) sekmesinden bildirin. Şunları eklemeyi unutmayın:
-- Hatanın ekran görüntüsü
-- İşletim sistemi ve Python sürümü
-- Hatanın oluştuğu adımlar
-
-### Özellik İsteği
-Yeni bir özellik mi istiyorsunuz? [Issues](https://github.com/EnginArslan49?tab=repositories) sekmesinden `feature request` etiketiyle önerinizi paylaşın.
-
----
-
-## 🙏 Teşekkürler
-
-- **Python** topluluğuna
-- **Tkinter** geliştiricilerine
-- **PyInstaller** ekibine
-- Ve bu uygulamayı kullanan **siz değerli kullanıcılara**
-
----
-
-<div align="center">
-
-**⭐ Bu projeyi faydalı bulduysanız yıldız vermeyi unutmayın! ⭐**
+**⭐ Projeyi faydalı bulduysanız yıldız vermeyi unutmayın! ⭐**
 
 **Engin ARSLAN tarafından ❤️ ile geliştirilmiştir.**
 
-© 2024 Engin ARSLAN — Tüm hakları saklıdır.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt=""/>
 
 </div>
