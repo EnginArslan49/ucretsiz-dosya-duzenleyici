@@ -229,8 +229,8 @@ Evet, 10.000+ dosyada işlem biraz zaman alabilir. İlerlemeyi işlem günlüğ�
 
 1. Depoyu fork'layın.
 2. Dal oluşturun: `git checkout -b ozellik/yeni-ozellik`
-3. PEP 8'e uygun kod yazın ve test edin.
-4. Commit edin: `git commit -m "feat: yeni özellik eklendi"`
+3. Yeni özellik ve geliştirmelerinizi gerçekleştirin.
+4. Commit edin: `git commit -m "feat: A, B ve C özellikleri eklendi, D ve E alanlarında geliştirmeler yapıldı."`
 5. Push edip **Pull Request** açın.
 
 Hata ve öneriler için [Issues](https://github.com/EnginArslan49/ucretsiz-dosya-duzenleyici/issues) sayfasını kullanın.
